@@ -27,6 +27,21 @@
  
 <br>
  
+### Projeto em destaque: Jumper Guard 🛡️
+
+Projeto final do **Elas Tech (PagBank e SoulCode)**, desenvolvido em equipe pela **JMPR-Tech**. O Jumper Guard simula uma conta digital que analisa o risco de um Pix antes da confirmação. Quando a transferência é sinalizada como de alto risco, a proposta é pausá-la para revisão sem bloquear a conta inteira.
+
+**Minha contribuição:** implementei o endpoint de análise de risco em **Python e FastAPI**, integrei o modelo de machine learning treinado pela equipe, escrevi testes e tratamento de erros e documentei o contrato com o backend em **Java/Spring Boot**. A API classifica o risco; ela não confirma nem executa transferências.
+
+| Parte do projeto | Repositório oficial |
+| --- | --- |
+| Visão geral, arquitetura e instruções | [Documentação](https://github.com/JMPR-Tech/jmpr-docs) |
+| Interface em Next.js e React | [Frontend](https://github.com/JMPR-Tech/jmpr-frontend) |
+| API em Java e Spring Boot | [Backend](https://github.com/JMPR-Tech/jmpr-backend) |
+| API em Python e FastAPI | [Machine Learning](https://github.com/JMPR-Tech/jmpr-ml) |
+
+**Minhas contribuições no GitHub:** [Endpoint de análise de risco](https://github.com/JMPR-Tech/jmpr-ml/pull/2) · [Testes e tratamento de erros](https://github.com/JMPR-Tech/jmpr-ml/pull/5) · [Contrato de integração com Java](https://github.com/JMPR-Tech/jmpr-ml/pull/6) · [Documentação da API de ML](https://github.com/JMPR-Tech/jmpr-ml/pull/9)
+
 ### Pra conteúdo sobre programação me segue a gente nas redes abaixo!
  
 <div> 
