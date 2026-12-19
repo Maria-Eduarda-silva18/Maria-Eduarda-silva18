@@ -1,8 +1,8 @@
 # Maria Eduarda Paulino da Silva
 
-**Estudante de Engenharia de Software | Backend Java, APIs Python e Machine Learning**
+**Estudante de Engenharia de Software | Backend Java e Python | Machine Learning**
 
-Estudo Engenharia de Software na Estácio. No **Elas Tech (PagBank e SoulCode)**, desenvolvi APIs, escrevi testes automatizados, revisei código em equipe e integrei um modelo de Machine Learning a uma aplicação. No Grupo Ser Educacional, usei o **TOTVS RM** para orientar alunos e acompanhar solicitações acadêmicas e financeiras. Busco minha primeira oportunidade em tecnologia, com foco em **desenvolvimento backend** ou **suporte a sistemas**.
+Estudo Engenharia de Software na Estácio. No **Elas Tech (PagBank e SoulCode)**, desenvolvi APIs, escrevi testes automatizados, revisei código em equipe e integrei um modelo de Machine Learning a uma aplicação. No Grupo Ser Educacional, usei o **TOTVS RM** para orientar alunos e acompanhar solicitações acadêmicas e financeiras. Busco minha primeira oportunidade em tecnologia, com foco em **desenvolvimento backend em Java e Python** ou **suporte a sistemas**.
 
 [LinkedIn](https://www.linkedin.com/in/maria-eduarda-paulino-da-silva-b25314181?utm_source=share_via&utm_content=profile&utm_medium=member_android) · [E-mail](mailto:mariaeduardapaulino2024@gmail.com)
 
